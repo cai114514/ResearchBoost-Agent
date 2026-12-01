@@ -63,7 +63,7 @@
 
 ## 亮点
 
-<a href="#已有结果"><img src="docs/assets/readme/card-results-zh.png" alt="最高 9.59× 加速，覆盖八个研究领域：30 个项目，每个都与自身的基线对比。" width="100%"></a>
+<a href="#已有结果"><img src="docs/assets/readme/card-results-zh.png" alt="最高 9.59× 加速，覆盖九个研究领域：31 个项目，每个都与自身的基线对比。" width="100%"></a>
 
 <a href="#快速开始"><img src="docs/assets/readme/card-prompt-zh.png" alt="在 Codex 或 Claude Code 里粘贴一段话；agent 自己找到代码，只问需要你决定的事，其余全部自己完成。" width="100%"></a>
 
@@ -73,7 +73,7 @@
 
 ## 已有结果
 
-<a href="https://ai4ai-for-anything.github.io/#research"><img src="docs/figures/results-overview.zh-CN.svg" alt="30 个项目按相对自身基线的加速比排名，从 9.59×（Motus）到 1.13×（3DGS），附验证方式" width="100%"></a>
+<a href="https://ai4ai-for-anything.github.io/#research"><img src="docs/figures/results-overview.zh-CN.svg" alt="31 个项目按相对自身基线的加速比排名，从 9.59×（Motus）到 1.13×（3DGS），附验证方式" width="100%"></a>
 
 <img src="docs/figures/results-time.zh-CN.svg" alt="6 个项目的基线与优化后耗时对比，例如 Motus 微调每次迭代从 7.47 s 降到 0.78 s，RoboTwin 完整评测从 73.5 h 降到 16.8 h" width="100%">
 
@@ -190,6 +190,17 @@
 
 </details>
 
+<details>
+<summary><strong>医学影像</strong> · 1 个项目 — nnU-Net</summary>
+
+| 项目 | 工作负载 | 加速比 |
+|---|---|---:|
+| [Faster-nnUNet](https://github.com/cai114514/Faster-nnUNet)（[@cai114514](https://github.com/cai114514) 贡献） | nnU-Net v2 3d_fullres 训练 · MSD Spleen · 在默认 torch.compile + AMP FP16 路径之上 | **1.42×** |
+
+[实验设置与验证记录（英文） →](docs/results/medical-imaging.md)
+
+</details>
+
 [完整结果索引（英文） →](docs/results/README.md) · [交互式官网 ↗](https://ai4ai-for-anything.github.io/#research) · [贡献你的结果 →](#贡献案例)
 
 ## RSI-Infra Bench
@@ -271,7 +282,7 @@ Codex 用 `codex --enable default_mode_request_user_input` 启动时会弹出提
 
 | 路径 | 内容 |
 |---|---|
-| [`docs/results/`](docs/results) | 30 个项目的分类报告、测量范围与验证记录（英文） |
+| [`docs/results/`](docs/results) | 31 个项目的分类报告、测量范围与验证记录（英文） |
 | [`docs/`](docs) | 英文文档：[方法](docs/methodology.md)、[评测](docs/judge.md)、[goal 模式](docs/goal-mode.md)、[任务运行指南](docs/run-a-task.md)、[四个任务的经验](docs/lessons.md) |
 | [`goal/`](goal) | 在 claw-orchestrator 上运行 Codex、Claude Code 或 Antigravity `/goal` 会话的工具：建任务目录的脚本、沙箱、各引擎的模型访问配置、启动 / 查看状态 / 发送提醒 / 恢复运行的脚本和最终评测、监控脚本，以及任务准备和监督 agent 的说明 |
 | [`numerics/`](numerics) | 各任务评测复制并固定版本的数值等价性检查组件：数据记录、逐位和分级比对、配对随机种子的训练轨迹比对、任务适配器基类及自测 |

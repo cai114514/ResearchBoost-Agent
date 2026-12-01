@@ -59,6 +59,7 @@ DOMAINS = [
     ("sci", "#e87ba4", "AI for Science", "AI for Science", "ProteinMPNN", "2.25×"),
     ("3d", "#333333", "3D recon", "三维重建", "VGGT", "2.19×"),
     ("llm", "#2a78d6", "LLM", "语言模型", "YOCO", "2.12×"),
+    ("med", "#8c564b", "Medical", "医学影像", "nnU-Net", "1.42×"),
 ]
 
 T = {
@@ -73,8 +74,8 @@ T = {
                     ("bench-run", "terminal", "Run the benchmark", "crimson"), ("bench-board", "chart", "Leaderboard & traces", "ink"),
                     ("bench-blog", "book", "Read the blog post", "light")],
         "cards": [
-            ("results", "chart", "01 · RESULTS", "Up to 9.59× faster,<br>across eight domains",
-             "30 projects, from LLM pretraining to 3D reconstruction, robot policies and protein design, each measured against its own baseline.",
+            ("results", "chart", "01 · RESULTS", "Up to 9.59× faster,<br>across nine domains",
+             "31 projects, from LLM pretraining to 3D reconstruction, robot policies, protein design and medical imaging, each measured against its own baseline.",
              "See all results"),
             ("prompt", "terminal", "02 · ONE PROMPT", "Paste one prompt,<br>get a verified speedup",
              "Open Codex or Claude Code on a GPU host. The agent finds the code, asks only what is yours to decide, and does the rest.",
@@ -149,8 +150,8 @@ T = {
                     ("bench-run", "terminal", "基准与运行方法", "crimson"), ("bench-board", "chart", "排行榜与 trace", "ink"),
                     ("bench-blog", "book", "阅读博客", "light")],
         "cards": [
-            ("results", "chart", "01 · 结果", "最高 9.59× 加速，<br>覆盖八个领域",
-             "30 个项目，覆盖大模型预训练、三维重建、机器人策略和蛋白质设计，每个都与自身的基线对比。",
+            ("results", "chart", "01 · 结果", "最高 9.59× 加速，<br>覆盖九个领域",
+             "31 个项目，覆盖大模型预训练、三维重建、机器人策略、蛋白质设计和医学影像，每个都与自身的基线对比。",
              "查看全部结果"),
             ("prompt", "terminal", "02 · 一段提示词", "粘贴一段话，<br>拿到验证过的加速",
              "在 GPU 主机上打开 Codex 或 Claude Code。agent 自己找到代码，只问需要你决定的事，其余全部自己完成。",
@@ -305,7 +306,7 @@ p {{ font-size:18px; line-height:1.55; color:var(--muted); }}
 .r {{ flex:1; height:318px; border-radius:20px; background:rgba(255,255,255,.75); border:1px solid var(--line);
       box-shadow:0 6px 18px -12px rgba(90,30,30,.3); padding:22px 24px; position:relative; min-width:0; }}
 /* results */
-.grid {{ display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; }}
+.grid {{ display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:10px; }}
 .tile {{ border-radius:14px; border:1px solid var(--line); background:#fff; padding:13px 10px 12px; }}
 .th {{ display:flex; align-items:center; gap:6px; font-size:12px; font-weight:600; color:var(--muted); white-space:nowrap; }}
 .sw {{ width:12px; height:12px; border-radius:4px; flex:none; }}
